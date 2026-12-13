@@ -17,8 +17,8 @@
   },
   "devDependencies": {
     "@area44/biome-config": "^2.3.4",
-    "@biomejs/biome": "^2.6.10",
-    "vite": "^8.4.1"
+    "@biomejs/biome": "^2.6.11",
+    "vite": "^8.4.2"
   },
-  "packageManager": "pnpm@12.26.0"
+  "packageManager": "pnpm@12.29.0"
 }
