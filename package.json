@@ -11,14 +11,14 @@
     "check": "biome check --write"
   },
   "dependencies": {
-    "@slidev/cli": "^53.2.1",
+    "@slidev/cli": "^53.5.2",
     "@slidev/theme-seriph": "^0.25.0",
-    "vue": "^3.5.47"
+    "vue": "^3.5.48"
   },
   "devDependencies": {
     "@area44/biome-config": "^2.3.4",
-    "@biomejs/biome": "^2.6.11",
-    "vite": "^8.4.2"
+    "@biomejs/biome": "^2.6.12",
+    "vite": "^8.4.6"
   },
-  "packageManager": "pnpm@12.29.0"
+  "packageManager": "pnpm@12.31.0"
 }
