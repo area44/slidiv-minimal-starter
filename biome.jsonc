@@ -1,6 +1,3 @@
 {
-  "extends": ["@area44/biome-config"],
-  "files": {
-    "includes": ["!**/*.md"]
-  }
+  "extends": ["@area44/biome-config/configs/recommended"]
 }
